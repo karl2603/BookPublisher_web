@@ -1,0 +1,376 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Open Sans';
+    background-color: rgb(239, 238, 243);
+    overflow-x: hidden;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.header {
+    padding: 40px 60px 10px;
+    background-color: white;
+    width: 100%;
+}
+
+.header i {
+    margin-right: 30px;
+    font-size: 20px;
+}
+
+.logo {
+    position: relative;
+    left: 250px;
+    top: 20px;
+}
+
+.searchbar {
+    position: relative;
+    left: 450px;
+}
+
+.searchbar input {
+    padding: 15px;
+    background-color: #efefef;
+    border: 0px;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    font-size: 18px;
+}
+
+.searchbar input:focus {
+    outline: 0px;
+}
+
+.searchbar button {
+    border: 0px;
+    padding: 15px 0px 15px 15px;
+    position: absolute;
+    background-color: #95ADBE;
+    color: #fff;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    cursor: pointer;
+    height: 100%;
+    font-weight: bold;
+}
+
+.searchbar i {
+    margin-left: 5%;
+}
+
+.headerlogo,
+.logo,
+.searchbar {
+    display: inline-block;
+}
+
+.logo {
+    vertical-align: middle;
+}
+
+.navbar {
+    position: sticky;
+    top: 0;
+    background-color: #fff;
+    padding: 30px;
+    z-index: 1;
+    text-align: center;
+}
+
+.navbar a {
+    color: #444444;
+    text-decoration: none;
+    text-transform: capitalize;
+    margin-right: 40px;
+}
+
+.sec1 {
+    padding: 70px;
+    position: relative;
+    left: 30px;
+    background-image: url(images/header-img.webp);
+    height: 100vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.sec1content {
+    margin-top: 140px;
+}
+
+.sec1content h1 {
+    font-size: 50px;
+    width: 800px;
+}
+
+.sec1content p {
+    font-size: 20px;
+    margin-top: 15px;
+    margin-bottom: 40px;
+}
+
+.viewbooks {
+    padding: 15px 25px;
+    border: 0;
+    border-radius: 5px;
+    font-family: inherit;
+    font-weight: bold;
+    font-size: 16px;
+    background-color: #95ADBE;
+    color: #fff;
+    cursor: pointer;
+}
+
+.explore {
+    padding: 15px 25px;
+    border: #95ADBE solid;
+    border-radius: 5px;
+    font-family: inherit;
+    font-weight: bold;
+    font-size: 16px;
+    margin-left: 30px;
+    color: #95ADBE;
+    cursor: pointer;
+}
+
+.sec2 {
+    padding: 20px;
+    background-color: #f5f4f0;
+    text-align: center;
+}
+
+.sec2content {
+    display: inline-block;
+    margin: 50px;
+}
+
+.sec2content h2 {
+    font-size: 45px;
+}
+
+.sec2content p {
+    margin-top: 10px;
+    text-transform: uppercase;
+}
+
+.sec3 {
+    margin: 100px 170px;
+    padding: 30px;
+}
+
+.sec3 img {
+    height: 550px;
+    width: 550px;
+    float: left;
+}
+
+.sec3content {
+    float: right;
+    width: 500px;
+}
+
+.sec3content span {
+    color: #ff785D;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.sec3content h2 {
+    font-size: 45px;
+    margin-top: 15px;
+    line-height: 1.4;
+}
+
+.abouttext {
+    margin-bottom: 10px;
+    margin-top: 5px;
+    margin-left: 2px;
+}
+
+.sec3content p {
+    margin-bottom: 20px;
+    line-height: 2;
+}
+
+.viewauthors {
+    padding: 15px 25px;
+    border: 0;
+    border-radius: 5px;
+    font-weight: bold;
+    font-family: inherit;
+    background-color: #95ADBE;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.sec4 {
+    clear: both;
+    text-align: center;
+    padding-top: 75px;
+}
+
+.sec4 span {
+    color: #ff785D;
+    font-weight: bold;
+    letter-spacing: 2;
+    text-transform: uppercase;
+}
+
+.sec4 h2 {
+    font-size: 45px;
+}
+
+.booklib {
+    margin-top: 60px;
+    width: 100%;
+}
+
+.booklib3 {
+    width: 400px;
+    display: inline-block;
+    margin-right: 30px;
+}
+
+.booklib3 img {
+    width: 240px;
+    height: 300px;
+    float: left;
+}
+
+.bookcontent {
+    float: right;
+    width: 150px;
+    text-align: left;
+    padding: 30px 0px 0px 20px;
+    position: relative;
+}
+
+.addtocart {
+    padding: 9px 15px;
+    border: black solid;
+    border-radius: 10px;
+    font-family: inherit;
+    font-weight: bold;
+    font-size: 10px;
+    color: black;
+    cursor: pointer;
+    text-transform: uppercase;
+    background-color: rgb(239, 238, 243);
+    position: absolute;
+    top: 240px;
+    left: 33px;
+    border-width: 2px;
+}
+
+.addtocart:hover {
+    background-color: black;
+    color: rgb(239, 238, 243);
+}
+
+.bookname {
+    font-size: 20px;
+    margin-top: 10px 0px;
+}
+
+.footer {
+    background-color: #1A1A1A;
+    color: #fff;
+    padding: 100px 100px 70px;
+    margin-top: 50px;
+
+}
+
+.footercontent {
+    width: 400px;
+    display: inline-block;
+    margin-right: 30px;
+}
+
+.footeraddress {
+    position: relative;
+    top: -135px;
+
+}
+
+.footercontact {
+    position: relative;
+    top: -80px;
+    right: -100px;
+}
+
+.footercontact i {
+    margin-right: 5px;
+}
+
+.footercontact p {
+    margin-bottom: 10px;
+}
+
+.footericons i {
+    padding: 12px;
+    background-color: #95ADBE;
+    color: #fff;
+    margin-right: 12px;
+    border-radius: 100%;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.footercontent h4 {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.quicklinks a {
+    text-decoration: none;
+    margin-bottom: 10px;
+    display: block;
+    color: #fff;
+}
+
+.footeraddress p {
+    margin-bottom: 10px;
+}
+
+.footeraddress i {
+    margin-right: 5px;
+}
+
+.quicklinks {
+    position: relative;
+    right: -120px;
+    top: -7px;
+}
+
+.quicklinks a:hover {
+    font-weight: bold;
+    color: #f5f4f0;
+}
+
+.cc {
+    background-color: #1A1A1A;
+    color: #fff;
+    font-size: 10px;
+    text-align: center;
+    padding-bottom: 5px;
+}
+
+.navbar a:hover {
+    cursor: pointer;
+    font-weight: 500;
+    text-decoration: underline;
+}
+
+.headerlogo:hover {
+    cursor: pointer;
+}
